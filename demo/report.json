@@ -1,0 +1,21 @@
+{
+  "sessions": [
+    {
+      "file": "20261027_111322.mp4",
+      "seconds": 2013,
+      "clean_seconds": 818,
+      "timelapse_seconds": 15.4
+    },
+    {
+      "file": "20261027_114746.mp4",
+      "seconds": 1627,
+      "clean_seconds": 754,
+      "timelapse_seconds": 15.5
+    }
+  ],
+  "raw_timelapse_seconds": 30.9,
+  "speedup": 0.86,
+  "output": "result.mp4",
+  "output_seconds": 39.0,
+  "recorded_seconds": 3640
+}
