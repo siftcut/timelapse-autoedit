@@ -68,7 +68,8 @@ works for many batch video jobs:
 - cutting long streams or lessons into highlights.
 
 Written in Python + ffmpeg. I work in writing and on fixed-price projects.
-**Contact:** open an issue in this repository.
+**Hire me:** [siftcut on Fiverr](https://www.fiverr.com/siftcut) — batch video automation, shorts with captions, photo slideshows.
+Or open an issue in this repository.
 
 ## License
 
